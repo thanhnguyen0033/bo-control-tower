@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T04:23:12.179504Z",
+  "generated_at": "2026-12-19T11:38:56.163974Z",
   "summary": {
     "total_depts": 8,
     "kpi_official": 8,
     "kpi_skipped": 0,
     "kpi_excluded": 0,
-    "generated_at": "2026-12-19T04:23:12.179503Z"
+    "generated_at": "2026-12-19T11:38:56.163973Z"
   },
   "departments": {
     "01_SAN_XUAT": {
@@ -67,7 +67,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-19T04:23:12.177517Z"
+      "calculated_at": "2026-12-19T11:38:56.162073Z"
     },
     "02_KHSX_OTIF": {
       "dept": "02_KHSX_OTIF",
@@ -112,7 +112,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-19T04:23:12.177569Z"
+      "calculated_at": "2026-12-19T11:38:56.162108Z"
     },
     "03_QLCL": {
       "dept": "03_QLCL",
@@ -161,7 +161,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-19T04:23:12.177596Z"
+      "calculated_at": "2026-12-19T11:38:56.162130Z"
     },
     "04_QLTB_CD": {
       "dept": "04_QLTB_CD",
@@ -300,7 +300,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-19T04:23:12.178796Z"
+      "calculated_at": "2026-12-19T11:38:56.163276Z"
     },
     "05_KHO": {
       "dept": "05_KHO",
@@ -357,7 +357,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-19T04:23:12.178827Z"
+      "calculated_at": "2026-12-19T11:38:56.163331Z"
     },
     "06_GSTT": {
       "dept": "06_GSTT",
@@ -412,7 +412,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-19T04:23:12.178843Z"
+      "calculated_at": "2026-12-19T11:38:56.163352Z"
     },
     "07_CONG_NGHE_SPM": {
       "dept": "07_CONG_NGHE_SPM",
@@ -423,7 +423,7 @@
         "total_samples": 243,
         "in_progress": 1,
         "completed": 0,
-        "leadtime_avg_days": 23.8,
+        "leadtime_avg_days": 23.9,
         "redo_count_total": 0,
         "risk_high": 0,
         "row_count": 243
@@ -434,7 +434,7 @@
             "total_samples": 117,
             "in_progress": 0,
             "completed": 0,
-            "leadtime_avg_days": 36.9,
+            "leadtime_avg_days": 37.1,
             "redo_count_total": 0,
             "risk_high": 0,
             "row_count": 117
@@ -458,7 +458,7 @@
             "total_samples": 7,
             "in_progress": 0,
             "completed": 0,
-            "leadtime_avg_days": 64.6,
+            "leadtime_avg_days": 64.9,
             "redo_count_total": 0,
             "risk_high": 0,
             "row_count": 7
@@ -471,7 +471,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-19T04:23:12.179473Z"
+      "calculated_at": "2026-12-19T11:38:56.163948Z"
     },
     "08_BO_CONTROL": {
       "dept": "08_BO_CONTROL",
@@ -520,7 +520,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-19T04:23:12.179493Z"
+      "calculated_at": "2026-12-19T11:38:56.163965Z"
     }
   }
 }

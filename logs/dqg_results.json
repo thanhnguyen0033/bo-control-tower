@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T22:52:20.636393Z",
-  "raw_data_from": "2026-12-21T22:52:20.529944Z",
+  "generated_at": "2026-12-22T05:55:32.838477Z",
+  "raw_data_from": "2026-12-22T05:55:32.741057Z",
   "summary": {
     "PASS": 8,
     "WARN": 0,
@@ -24,7 +24,7 @@
         "WARN Row 1001 col 'Nhà máy' = 'GS10' not in ['GS1', 'GS5', 'GS6', 'GSQV']",
         "WARN Row 1002 col 'Nhà máy' = 'GS11' not in ['GS1', 'GS5', 'GS6', 'GSQV']"
       ],
-      "validated_at": "2026-12-21T22:52:20.635806Z"
+      "validated_at": "2026-12-22T05:55:32.837837Z"
     },
     "02_KHSX_OTIF": {
       "dept": "02_KHSX_OTIF",
@@ -36,7 +36,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-21T22:52:20.635836Z"
+      "validated_at": "2026-12-22T05:55:32.837882Z"
     },
     "03_QLCL": {
       "dept": "03_QLCL",
@@ -48,7 +48,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-21T22:52:20.635858Z"
+      "validated_at": "2026-12-22T05:55:32.837909Z"
     },
     "04_QLTB_CD": {
       "dept": "04_QLTB_CD",
@@ -60,7 +60,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-21T22:52:20.636216Z"
+      "validated_at": "2026-12-22T05:55:32.838284Z"
     },
     "05_KHO": {
       "dept": "05_KHO",
@@ -72,7 +72,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-21T22:52:20.636238Z"
+      "validated_at": "2026-12-22T05:55:32.838307Z"
     },
     "06_GSTT": {
       "dept": "06_GSTT",
@@ -84,7 +84,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-21T22:52:20.636251Z"
+      "validated_at": "2026-12-22T05:55:32.838321Z"
     },
     "07_CONG_NGHE_SPM": {
       "dept": "07_CONG_NGHE_SPM",
@@ -96,7 +96,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-21T22:52:20.636371Z"
+      "validated_at": "2026-12-22T05:55:32.838453Z"
     },
     "08_BO_CONTROL": {
       "dept": "08_BO_CONTROL",
@@ -108,7 +108,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-21T22:52:20.636383Z"
+      "validated_at": "2026-12-22T05:55:32.838466Z"
     }
   }
 }

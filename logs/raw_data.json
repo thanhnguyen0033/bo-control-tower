@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:16:47.017165Z",
+  "generated_at": "2026-12-25T19:37:50.395979Z",
   "summary": {
     "total": 8,
     "configured": 8,
@@ -31938,7 +31938,7 @@
         "Người kiểm tra DL"
       ],
       "row_count": 1994,
-      "fetched_at": "2026-12-25T13:16:40.987933Z",
+      "fetched_at": "2026-12-25T19:37:45.706542Z",
       "note": ""
     },
     "02_KHSX_OTIF": {
@@ -32000,7 +32000,7 @@
         "Người kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-25T13:16:41.919312Z",
+      "fetched_at": "2026-12-25T19:37:46.479945Z",
       "note": ""
     },
     "03_QLCL": {
@@ -32077,7 +32077,7 @@
         "Ghi chú kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-25T13:16:43.218256Z",
+      "fetched_at": "2026-12-25T19:37:46.999324Z",
       "note": ""
     },
     "04_QLTB_CD": {
@@ -43974,7 +43974,7 @@
         "Link bằng chứng"
       ],
       "row_count": 848,
-      "fetched_at": "2026-12-25T13:16:43.873823Z",
+      "fetched_at": "2026-12-25T19:37:47.448132Z",
       "note": ""
     },
     "05_KHO": {
@@ -44045,7 +44045,7 @@
         "Ghi chú kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-25T13:16:44.799719Z",
+      "fetched_at": "2026-12-25T19:37:48.269647Z",
       "note": ""
     },
     "06_GSTT": {
@@ -44104,7 +44104,7 @@
         "Remark"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-25T13:16:45.164462Z",
+      "fetched_at": "2026-12-25T19:37:48.627061Z",
       "note": ""
     },
     "07_CONG_NGHE_SPM": {
@@ -48019,7 +48019,7 @@
         "Remark"
       ],
       "row_count": 243,
-      "fetched_at": "2026-12-25T13:16:46.150994Z",
+      "fetched_at": "2026-12-25T19:37:49.594820Z",
       "note": ""
     },
     "08_BO_CONTROL": {
@@ -48064,7 +48064,7 @@
         "Remark"
       ],
       "row_count": 1,
-      "fetched_at": "2026-12-25T13:16:47.017145Z",
+      "fetched_at": "2026-12-25T19:37:50.395960Z",
       "note": ""
     }
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:01:01.162568Z",
+  "generated_at": "2026-12-26T12:37:44.463509Z",
   "summary": {
     "total": 8,
     "configured": 8,
@@ -31938,7 +31938,7 @@
         "Người kiểm tra DL"
       ],
       "row_count": 1994,
-      "fetched_at": "2026-12-26T05:00:56.157877Z",
+      "fetched_at": "2026-12-26T12:37:38.945712Z",
       "note": ""
     },
     "02_KHSX_OTIF": {
@@ -32000,7 +32000,7 @@
         "Người kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-26T05:00:57.103237Z",
+      "fetched_at": "2026-12-26T12:37:40.261918Z",
       "note": ""
     },
     "03_QLCL": {
@@ -32077,7 +32077,7 @@
         "Ghi chú kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-26T05:00:57.601513Z",
+      "fetched_at": "2026-12-26T12:37:40.838224Z",
       "note": ""
     },
     "04_QLTB_CD": {
@@ -43974,7 +43974,7 @@
         "Link bằng chứng"
       ],
       "row_count": 848,
-      "fetched_at": "2026-12-26T05:00:58.155497Z",
+      "fetched_at": "2026-12-26T12:37:41.329424Z",
       "note": ""
     },
     "05_KHO": {
@@ -44045,7 +44045,7 @@
         "Ghi chú kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-26T05:00:58.992421Z",
+      "fetched_at": "2026-12-26T12:37:42.242961Z",
       "note": ""
     },
     "06_GSTT": {
@@ -44104,7 +44104,7 @@
         "Remark"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-26T05:00:59.344949Z",
+      "fetched_at": "2026-12-26T12:37:42.661057Z",
       "note": ""
     },
     "07_CONG_NGHE_SPM": {
@@ -44667,7 +44667,7 @@
           "Due_Date": "2026-05-14",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "232",
+          "Leadtime_Days": "233",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -45227,7 +45227,7 @@
           "Due_Date": "2026-05-20",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "223",
+          "Leadtime_Days": "224",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -45723,7 +45723,7 @@
           "Due_Date": "2026-06-03",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "217",
+          "Leadtime_Days": "218",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -46075,7 +46075,7 @@
           "Due_Date": "2026-06-06",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "210",
+          "Leadtime_Days": "211",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -46379,7 +46379,7 @@
           "Due_Date": "2026-06-12",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "203",
+          "Leadtime_Days": "204",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -46443,7 +46443,7 @@
           "Due_Date": "2026-06-12",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "203",
+          "Leadtime_Days": "204",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -46987,7 +46987,7 @@
           "Due_Date": "2026-06-30",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "188",
+          "Leadtime_Days": "189",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47003,7 +47003,7 @@
           "Due_Date": "2026-06-30",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "188",
+          "Leadtime_Days": "189",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47067,7 +47067,7 @@
           "Due_Date": "2026-06-21",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "192",
+          "Leadtime_Days": "193",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47099,7 +47099,7 @@
           "Due_Date": "2026-06-26",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "188",
+          "Leadtime_Days": "189",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47611,7 +47611,7 @@
           "Due_Date": "2026-07-10",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "175",
+          "Leadtime_Days": "176",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47627,7 +47627,7 @@
           "Due_Date": "2026-07-10",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "175",
+          "Leadtime_Days": "176",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47643,7 +47643,7 @@
           "Due_Date": "2026-07-09",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "175",
+          "Leadtime_Days": "176",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47659,7 +47659,7 @@
           "Due_Date": "2026-07-09",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "175",
+          "Leadtime_Days": "176",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47675,7 +47675,7 @@
           "Due_Date": "2026-07-09",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "175",
+          "Leadtime_Days": "176",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47691,7 +47691,7 @@
           "Due_Date": "2026-07-09",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "174",
+          "Leadtime_Days": "175",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47771,7 +47771,7 @@
           "Due_Date": "2026-07-14",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "170",
+          "Leadtime_Days": "171",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47787,7 +47787,7 @@
           "Due_Date": "2026-07-14",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "170",
+          "Leadtime_Days": "171",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47803,7 +47803,7 @@
           "Due_Date": "2026-07-14",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "170",
+          "Leadtime_Days": "171",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47819,7 +47819,7 @@
           "Due_Date": "2026-07-15",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "170",
+          "Leadtime_Days": "171",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47835,7 +47835,7 @@
           "Due_Date": "2026-07-15",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "170",
+          "Leadtime_Days": "171",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47851,7 +47851,7 @@
           "Due_Date": "2026-07-15",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "170",
+          "Leadtime_Days": "171",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47963,7 +47963,7 @@
           "Due_Date": "2026-07-13",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "170",
+          "Leadtime_Days": "171",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47979,7 +47979,7 @@
           "Due_Date": "2026-07-14",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "167",
+          "Leadtime_Days": "168",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -47995,7 +47995,7 @@
           "Due_Date": "2026-07-14",
           "Ngày hoàn thành": "",
           "Trạng thái": "New",
-          "Leadtime_Days": "167",
+          "Leadtime_Days": "168",
           "Redo_Count": "",
           "Risk_Level": "Low",
           "Customer_Impact": "",
@@ -48019,7 +48019,7 @@
         "Remark"
       ],
       "row_count": 243,
-      "fetched_at": "2026-12-26T05:01:00.270071Z",
+      "fetched_at": "2026-12-26T12:37:43.575631Z",
       "note": ""
     },
     "08_BO_CONTROL": {
@@ -48064,7 +48064,7 @@
         "Remark"
       ],
       "row_count": 1,
-      "fetched_at": "2026-12-26T05:01:01.162542Z",
+      "fetched_at": "2026-12-26T12:37:44.463465Z",
       "note": ""
     }
   }

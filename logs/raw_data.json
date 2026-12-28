@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:32:30.112001Z",
+  "generated_at": "2026-12-28T05:17:45.698210Z",
   "summary": {
     "total": 8,
     "configured": 8,
@@ -31938,7 +31938,7 @@
         "Người kiểm tra DL"
       ],
       "row_count": 1994,
-      "fetched_at": "2026-12-27T23:32:24.795218Z",
+      "fetched_at": "2026-12-28T05:17:41.083707Z",
       "note": ""
     },
     "02_KHSX_OTIF": {
@@ -32000,7 +32000,7 @@
         "Người kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-27T23:32:25.612902Z",
+      "fetched_at": "2026-12-28T05:17:41.912847Z",
       "note": ""
     },
     "03_QLCL": {
@@ -32077,7 +32077,7 @@
         "Ghi chú kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-27T23:32:26.140246Z",
+      "fetched_at": "2026-12-28T05:17:42.384750Z",
       "note": ""
     },
     "04_QLTB_CD": {
@@ -43957,6 +43957,104 @@
           "Hành động cần làm": "",
           "Trạng thái": "Done",
           "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-22",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy in KBA số 1",
+          "Thời gian dừng (phút)": "50",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-23",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy in H4 số 2",
+          "Thời gian dừng (phút)": "30",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-23",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy in H4 số 1",
+          "Thời gian dừng (phút)": "60",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-24",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy in H4 số 2",
+          "Thời gian dừng (phút)": "60",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-24",
+          "Ca": "Ca 2",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy in H2 số 1",
+          "Thời gian dừng (phút)": "45",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-25",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy in H4 số 2",
+          "Thời gian dừng (phút)": "55",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-25",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy in H2 số 1",
+          "Thời gian dừng (phút)": "40",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
         }
       ],
       "columns": [
@@ -43973,8 +44071,8 @@
         "Trạng thái",
         "Link bằng chứng"
       ],
-      "row_count": 848,
-      "fetched_at": "2026-12-27T23:32:26.716560Z",
+      "row_count": 855,
+      "fetched_at": "2026-12-28T05:17:42.988036Z",
       "note": ""
     },
     "05_KHO": {
@@ -44045,7 +44143,7 @@
         "Ghi chú kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-27T23:32:27.653846Z",
+      "fetched_at": "2026-12-28T05:17:43.739198Z",
       "note": ""
     },
     "06_GSTT": {
@@ -44104,7 +44202,7 @@
         "Remark"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-27T23:32:28.064132Z",
+      "fetched_at": "2026-12-28T05:17:44.280782Z",
       "note": ""
     },
     "07_CONG_NGHE_SPM": {
@@ -48019,7 +48117,7 @@
         "Remark"
       ],
       "row_count": 243,
-      "fetched_at": "2026-12-27T23:32:29.031860Z",
+      "fetched_at": "2026-12-28T05:17:44.752847Z",
       "note": ""
     },
     "08_BO_CONTROL": {
@@ -48064,7 +48162,7 @@
         "Remark"
       ],
       "row_count": 1,
-      "fetched_at": "2026-12-27T23:32:30.111976Z",
+      "fetched_at": "2026-12-28T05:17:45.698187Z",
       "note": ""
     }
   }

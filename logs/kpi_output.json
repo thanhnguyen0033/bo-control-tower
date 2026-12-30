@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T23:13:54.170289Z",
+  "generated_at": "2026-12-30T05:29:16.082698Z",
   "summary": {
     "total_depts": 8,
     "kpi_official": 8,
     "kpi_skipped": 0,
     "kpi_excluded": 0,
-    "generated_at": "2026-12-29T23:13:54.170288Z"
+    "generated_at": "2026-12-30T05:29:16.082696Z"
   },
   "departments": {
     "01_SAN_XUAT": {
@@ -67,7 +67,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-29T23:13:54.167993Z"
+      "calculated_at": "2026-12-30T05:29:16.079969Z"
     },
     "02_KHSX_OTIF": {
       "dept": "02_KHSX_OTIF",
@@ -112,7 +112,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-29T23:13:54.168058Z"
+      "calculated_at": "2026-12-30T05:29:16.080034Z"
     },
     "03_QLCL": {
       "dept": "03_QLCL",
@@ -161,7 +161,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-29T23:13:54.168088Z"
+      "calculated_at": "2026-12-30T05:29:16.080068Z"
     },
     "04_QLTB_CD": {
       "dept": "04_QLTB_CD",
@@ -169,9 +169,9 @@
       "dqg_status": "PASS",
       "official": true,
       "kpis": {
-        "total_downtime_min": 67778.4,
-        "total_downtime_hrs": 1129.64,
-        "breakdown_events": 909,
+        "total_downtime_min": 68303.4,
+        "total_downtime_hrs": 1138.39,
+        "breakdown_events": 914,
         "pm_events": 2,
         "top_machines": [
           {
@@ -195,7 +195,7 @@
             "downtime_min": 2085.0
           }
         ],
-        "row_count": 912
+        "row_count": 917
       },
       "site_breakdown": {
         "GS1": {
@@ -232,18 +232,18 @@
         },
         "GS5": {
           "kpis": {
-            "total_downtime_min": 13725.0,
-            "total_downtime_hrs": 228.75,
-            "breakdown_events": 210,
+            "total_downtime_min": 14250.0,
+            "total_downtime_hrs": 237.5,
+            "breakdown_events": 215,
             "pm_events": 0,
             "top_machines": [
               {
-                "machine": "Máy in KBA số 2",
+                "machine": "Máy in KBA số 1",
                 "downtime_min": 1645.0
               },
               {
-                "machine": "Máy in KBA số 1",
-                "downtime_min": 1560.0
+                "machine": "Máy in KBA số 2",
+                "downtime_min": 1645.0
               },
               {
                 "machine": "Máy in KBA số 3",
@@ -258,9 +258,9 @@
                 "downtime_min": 875.0
               }
             ],
-            "row_count": 210
+            "row_count": 215
           },
-          "row_count": 210
+          "row_count": 215
         },
         "GS6": {
           "kpis": {
@@ -300,7 +300,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-29T23:13:54.169499Z"
+      "calculated_at": "2026-12-30T05:29:16.081774Z"
     },
     "05_KHO": {
       "dept": "05_KHO",
@@ -357,7 +357,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-29T23:13:54.169537Z"
+      "calculated_at": "2026-12-30T05:29:16.081815Z"
     },
     "06_GSTT": {
       "dept": "06_GSTT",
@@ -412,7 +412,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-29T23:13:54.169555Z"
+      "calculated_at": "2026-12-30T05:29:16.081837Z"
     },
     "07_CONG_NGHE_SPM": {
       "dept": "07_CONG_NGHE_SPM",
@@ -471,7 +471,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-29T23:13:54.170253Z"
+      "calculated_at": "2026-12-30T05:29:16.082659Z"
     },
     "08_BO_CONTROL": {
       "dept": "08_BO_CONTROL",
@@ -520,7 +520,7 @@
           "note": "No data for this site"
         }
       },
-      "calculated_at": "2026-12-29T23:13:54.170277Z"
+      "calculated_at": "2026-12-30T05:29:16.082685Z"
     }
   }
 }

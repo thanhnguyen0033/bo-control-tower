@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:13:54.011691Z",
+  "generated_at": "2026-12-30T05:29:15.910834Z",
   "summary": {
     "total": 8,
     "configured": 8,
@@ -31938,7 +31938,7 @@
         "Người kiểm tra DL"
       ],
       "row_count": 1994,
-      "fetched_at": "2026-12-29T23:13:49.231364Z",
+      "fetched_at": "2026-12-30T05:29:10.541321Z",
       "note": ""
     },
     "02_KHSX_OTIF": {
@@ -32000,7 +32000,7 @@
         "Người kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-29T23:13:49.857601Z",
+      "fetched_at": "2026-12-30T05:29:11.287881Z",
       "note": ""
     },
     "03_QLCL": {
@@ -32077,7 +32077,7 @@
         "Ghi chú kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-29T23:13:50.360491Z",
+      "fetched_at": "2026-12-30T05:29:11.810288Z",
       "note": ""
     },
     "04_QLTB_CD": {
@@ -44853,6 +44853,76 @@
           "Hành động cần làm": "",
           "Trạng thái": "Done",
           "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-29",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy xén Longer TTin",
+          "Thời gian dừng (phút)": "20",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-29",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy in KBA số 1",
+          "Thời gian dừng (phút)": "45",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-29",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy in KBA số 1",
+          "Thời gian dừng (phút)": "40",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-29",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy cán màng số 1",
+          "Thời gian dừng (phút)": "210",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
+        },
+        {
+          "Ngay": "2026-12-28",
+          "Ca": "Ca 1",
+          "Nhà máy": "GS5",
+          "Mã máy": "Máy bồi DingShung số 4",
+          "Thời gian dừng (phút)": "210",
+          "Loại dừng máy": "Breakdown",
+          "Mã nguyên nhân": "",
+          "Loại sự cố": "Breakdown",
+          "PIC trực tiếp": "Mr Nam",
+          "Hành động cần làm": "",
+          "Trạng thái": "Done",
+          "Link bằng chứng": ""
         }
       ],
       "columns": [
@@ -44869,8 +44939,8 @@
         "Trạng thái",
         "Link bằng chứng"
       ],
-      "row_count": 912,
-      "fetched_at": "2026-12-29T23:13:50.891723Z",
+      "row_count": 917,
+      "fetched_at": "2026-12-30T05:29:12.646914Z",
       "note": ""
     },
     "05_KHO": {
@@ -44941,7 +45011,7 @@
         "Ghi chú kiểm tra DL"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-29T23:13:51.809768Z",
+      "fetched_at": "2026-12-30T05:29:13.623922Z",
       "note": ""
     },
     "06_GSTT": {
@@ -45000,7 +45070,7 @@
         "Remark"
       ],
       "row_count": 2,
-      "fetched_at": "2026-12-29T23:13:52.185134Z",
+      "fetched_at": "2026-12-30T05:29:14.052631Z",
       "note": ""
     },
     "07_CONG_NGHE_SPM": {
@@ -48915,7 +48985,7 @@
         "Remark"
       ],
       "row_count": 243,
-      "fetched_at": "2026-12-29T23:13:53.043296Z",
+      "fetched_at": "2026-12-30T05:29:14.981399Z",
       "note": ""
     },
     "08_BO_CONTROL": {
@@ -48960,7 +49030,7 @@
         "Remark"
       ],
       "row_count": 1,
-      "fetched_at": "2026-12-29T23:13:54.011666Z",
+      "fetched_at": "2026-12-30T05:29:15.910815Z",
       "note": ""
     }
   }

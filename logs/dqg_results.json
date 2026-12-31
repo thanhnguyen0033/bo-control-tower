@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T02:17:02.719296Z",
-  "raw_data_from": "2026-12-31T02:17:02.641111Z",
+  "generated_at": "2026-12-31T11:58:59.051875Z",
+  "raw_data_from": "2026-12-31T11:58:58.950398Z",
   "summary": {
     "PASS": 8,
     "WARN": 0,
@@ -24,7 +24,7 @@
         "WARN Row 1001 col 'Nhà máy' = 'GS10' not in ['GS1', 'GS5', 'GS6', 'GSQV']",
         "WARN Row 1002 col 'Nhà máy' = 'GS11' not in ['GS1', 'GS5', 'GS6', 'GSQV']"
       ],
-      "validated_at": "2026-12-31T02:17:02.718865Z"
+      "validated_at": "2026-12-31T11:58:59.051253Z"
     },
     "02_KHSX_OTIF": {
       "dept": "02_KHSX_OTIF",
@@ -36,7 +36,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-31T02:17:02.718891Z"
+      "validated_at": "2026-12-31T11:58:59.051282Z"
     },
     "03_QLCL": {
       "dept": "03_QLCL",
@@ -48,19 +48,19 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-31T02:17:02.718906Z"
+      "validated_at": "2026-12-31T11:58:59.051302Z"
     },
     "04_QLTB_CD": {
       "dept": "04_QLTB_CD",
       "dqg_status": "PASS",
       "description": "Thiet Bi - Machine Downtime",
-      "row_count": 917,
+      "row_count": 918,
       "fail_count": 0,
       "warn_count": 0,
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-31T02:17:02.719172Z"
+      "validated_at": "2026-12-31T11:58:59.051695Z"
     },
     "05_KHO": {
       "dept": "05_KHO",
@@ -72,7 +72,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-31T02:17:02.719187Z"
+      "validated_at": "2026-12-31T11:58:59.051717Z"
     },
     "06_GSTT": {
       "dept": "06_GSTT",
@@ -84,7 +84,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-31T02:17:02.719197Z"
+      "validated_at": "2026-12-31T11:58:59.051730Z"
     },
     "07_CONG_NGHE_SPM": {
       "dept": "07_CONG_NGHE_SPM",
@@ -96,7 +96,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-31T02:17:02.719280Z"
+      "validated_at": "2026-12-31T11:58:59.051851Z"
     },
     "08_BO_CONTROL": {
       "dept": "08_BO_CONTROL",
@@ -108,7 +108,7 @@
       "fail_pct": 0.0,
       "missing_columns": [],
       "issues": [],
-      "validated_at": "2026-12-31T02:17:02.719289Z"
+      "validated_at": "2026-12-31T11:58:59.051865Z"
     }
   }
 }
